@@ -1,0 +1,8 @@
+<h2>Contact List</h2>
+<ul>
+  {% for contact in contacts %}
+    <li>{{ contact.name }} - {{ contact.email }} - {{ contact.phone }}</li>
+  {% endfor %}
+</ul>
+<a href="{% url 'add_contact' %}">➕ Add New Contact</a> | 
+<a href="{% url 'feedback' %}">✉️ Send Feedback</a>
